@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@keyframes dataFlow {
+  0% {
+    left: -10%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    left: 110%;
+    opacity: 0;
+  }
+}
+
+.animate-data-flow {
+  animation: dataFlow 2s linear infinite;
+}
+
+.animate-data-flow-delayed {
+  animation: dataFlow 2s linear infinite;
+  animation-delay: 1s;
+}
