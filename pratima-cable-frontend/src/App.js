@@ -2393,7 +2393,7 @@ import {
 import PratimaCableLogo from './PratimaCableLogo';
 
 // API Configuration
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'https://pratima-cable-api.onrender.com/api';
 
 // Helper function to get auth token
 const getToken = () => localStorage.getItem('token');
